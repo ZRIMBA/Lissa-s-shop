@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Lissa's Shop</title>
+    <link rel="icon" href="/img/logo.png">
+    <link rel="apple-touch-icon" href="/img/logo.png">
+    <link rel="stylesheet" href="./css/style-signin.css">
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+</head>
+<body>
+    <div class="container-login">
+
+        <div class="box-logo">
+            <div id="logo"></div>
+        </div>
+
+        <div class="box-inscription">
+            <form action="" id="signupForm">
+                <!-- Infos personnelles -->
+                <h5>Créer un compte</h5>
+                <div class="box-input">
+                    <input type="text" required>
+                    <span>Nom</span>
+                </div>
+                <div class="box-input">
+                    <input type="text" required>
+                    <span>Prénoms</span>
+                </div>
+
+                <!-- Connexion -->
+                <div class="box-input">
+                    <input type="email" required>
+                    <span>Email</span>
+                </div>
+                <div class="alert box-input">
+                    <input type="password" id="password" minlength="8" required>
+                    <span>Mot de passe</span>
+                    <i class="fa-solid fa-eye-slash"></i>
+
+                </div>
+                <div class="alert box-input">
+                    <input type="password" id="confirm_password" required>
+                    <span>Confirmer mot de passe</span>
+                    <i class="fa-solid fa-eye-slash"></i>
+                    <p class="error" id="passwordError">⚠️ Les mots de passe ne correspondent pas</p>
+                </div>
+
+                <!-- contact -->
+                <div class="box-input">
+                    <input type="tel" required>
+                    <span>Télephone</span>
+                </div>
+                <div class="box-input">
+                    <input type="text" required>
+                    <span>Pays</span>
+                </div>
+                <div class="box-input">
+                    <input type="text" required>
+                    <span>Ville</span>
+                </div>
+
+                <!-- Option -->
+                <div class="checkbox-group">
+                    <div class="checkbox-group-item">
+                        <input type="checkbox" id="newsletter">
+                        <label for="newsletter">Je souhaite recevoir des offres spéciales</label>
+                    </div>
+                </div>
+
+                <button type="submit">S’inscrire</button>
+                
+            </form>
+            <div class="create-account">
+                <p>J'ai déjà un compte ?</p>
+                <a href="logIn.html">Me connecter</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./js/script-signin.js"></script>
+</body>
+</html>

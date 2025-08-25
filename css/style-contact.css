@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+body{
+    width: 100%;
+    background-color: #FAF8F6;
+}
+.template-contact{
+    display: grid;
+    grid-template-rows: auto auto;
+}
+.template-contact .container{
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    gap: 30px;
+    padding-bottom: 40px;
+}
+/* Header contact ----------------------*/
+.container .header-contact{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+    gap: 10px;
+}
+.container .header-contact h1{
+    font-size: 1.5rem;
+    color: black;
+}
+.container .header-contact p{
+    font-size: 0.9rem;
+    color: gray;
+    font-weight: bold;
+}
+
+/* item contact ----------------------*/
+.container .body-contact{
+    display: grid;
+    grid-template-columns: 500px 1fr;
+    padding: 0 160px;
+    gap: 30px;
+}
+.body-contact .contact-item{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 40px;
+}
+.contact-item i{
+    font-size: 1.4rem;
+    color: rgb(188, 154, 2);
+}
+.contact-item h2{
+    font-size: 1rem;
+    color: black;
+}
+.contact-item p{
+    font-size: 0.8rem;
+    color: gray;
+    font-weight: bold;
+}
+
+/* Box message --------------------------------*/
+.container .box-msg{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+.box-msg h3{
+    font-size: 1rem;
+    color: #333;
+}
+.box-msg form{
+    position: relative;
+    background-color: white;
+    width: 600px;
+    height: 380px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 80px;
+}
+.box-msg form .box-msg-item{
+    position: relative;
+    width: 86%;
+    border-radius: 10px;
+    height: 40px;
+}
+.box-msg-item input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: solid 1px gray;
+    border-radius: 10px;
+    padding: 0 20px;
+    font-size: 0.8rem;
+    color: gray;
+    transition: all 0.3s ease;
+}
+.box-msg-item span{
+    position: absolute;
+    left: 21px;
+    top: 10px;
+    text-transform: capitalize;
+    font-size: 0.8rem;
+    color: gray;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.box-msg-item input:focus{
+    outline: none;
+    border: solid 1px rgb(233, 191, 2);
+    box-shadow: 0 0 3px rgba(233, 191, 2, 0.489);
+}
+.box-msg-item input:focus + span{
+    top: -10px;
+    left: 15px;
+    background-color: white;
+    font-size: 0.6rem;
+    padding: 3px 5px;
+    border-radius: 2px;
+    color: rgb(233, 191, 2);
+    border-right: solid 1px rgb(233, 191, 2);
+    border-left: solid 1px rgb(233, 191, 2);
+}
+#box-msg{
+    width: 86%;
+    height: 200px;
+}
+#box-msg textarea{ 
+    width: 100%;
+    height: 100%;
+    padding: 10px 20px;
+    border: solid 1px gray;
+    border-radius: 10px;
+    color: gray;
+    font-size: 0.8rem;
+}
+#box-msg textarea:focus{ 
+    outline: none;
+    border: solid 1px rgb(233, 191, 2);
+    box-shadow: 0 0 3px rgba(233, 191, 2, 0.489);
+}
+
+.box-msg form button{
+    position: absolute;
+    bottom: 18px;
+    right: 43px;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.box-msg form button:hover{
+    box-shadow: 0 0 5px rgb(233, 191, 2);
+    background-color: rgb(233, 191, 2);
+}
+
+
+
+@media (max-width: 768px) {
+    /* header contact -----------------------------*/
+    .container .header-contact{
+        padding: 20px 0;
+    }
+    .container .header-contact h1{
+        font-size: 1rem;
+    }
+    .container .header-contact p{
+        font-size: 0.7rem;
+    }
+    .container .body-contact{
+        grid-template-columns: 1fr 1fr;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    /* contact item -----------------------------*/
+    .body-contact .contact-item{
+        gap: 7px;
+        padding: 10px 10px 10px 15px;
+    }
+    .contact-item i{
+        font-size: 1rem;
+        color: rgb(188, 154, 2);
+    }
+    .contact-item h2{
+        font-size: 0.8rem;
+        color: black;
+    }
+    .contact-item p{
+        font-size: 0.6rem;
+        color: gray;
+        font-weight: bold;
+    }
+
+    /* Textarea -----------------------------*/
+    .box-msg h3{
+        font-size: 0.8rem;
+    }
+    .container .box-msg{
+        gap: 10px;
+    }
+    .box-msg form{
+        width: 340px;
+        height: 310px;
+        gap: 10px;
+        padding-top: 20px;
+        padding-bottom: 0px;
+    }
+    .box-msg form button{
+        right: 30px;
+    }
+    .box-msg form .box-msg-item, #box-msg{
+        zoom: 0.7;
+    }
+}

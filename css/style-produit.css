@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+body{
+    width: 100%;
+    background-color: #FAF8F6;
+    min-height: 100vh;
+}
+#header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.template-produit{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    min-height: 100vh;
+}
+.header-produit{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+.header-produit .h2{
+    color: black;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.header-produit .subtitle{
+    font-size: 0.8rem;
+    color: gray;
+}
+.header-produit .titre{
+    line-height: 1.6;
+}
+
+/*dropdown-menu -----------------------------*/
+.article-card .dropdown-menu{
+    position: relative;
+    border: solid 1.5px #333;
+    height: 35px;
+    width: 200px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.dropdown-menu .box-menu{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.box-menu input{
+    border: none;
+    height: 100%;
+    width: 100%;
+    outline: none;
+    padding-left: 20px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.box-menu input::placeholder{
+    color: #333;
+    font-weight: bold;
+}
+.box-menu .fa-chevron-down{
+    color: #333;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.dropdown-menu .option{
+    position: absolute;
+    z-index: 9;
+    top: 38px;
+    border: solid 1px #333;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    display: none;
+}
+.dropdown-menu .option span{
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: #333;
+}
+.dropdown-menu .option span:hover{
+    background-color: rgb(225, 46, 156);
+    color: white;
+}
+/*--------------------------------------------------------------------------------*/
+
+
+.article-card{
+    display: grid;
+    grid-template-rows: auto auto;
+}
+.produit{
+    /*border: solid 2px violet;*/
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 0 90px;
+}
+.article-card .produit-card{
+    /*border: solid 3px rgb(114, 172, 0);*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 20px;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(128, 128, 128, 0.473);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.article-card .produit-card:hover{
+    transform: translateY(-10px);
+}
+.produit-card .picture{
+    /*border: solid 2px black;*/
+    height: 200px;
+    width: 200px;
+    overflow: hidden;
+}
+.produit-card .picture img{
+    height: 200px;
+    width: 200px;
+    scale: 0.8;
+    object-fit: cover;
+}
+.produit-card .price{
+    color: rgb(103, 103, 103);
+    font-size: 0.9rem;
+}
+.produit-card button{
+    width: 100px;
+    height: 30px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border: solid 1px black;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.produit-card button:hover{
+    cursor: pointer;
+    color: white;
+    background-color: #333;
+}
+.produit-card h3{
+    font-size: 1rem;
+    color: black;
+}
+.article-card{
+    margin-bottom: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .produit{
+        grid-template-columns: 1fr 1fr;
+        padding: 10px 10px;
+    }
+    .header-produit{
+        padding: 20px 20px;
+        padding-top: 50px;
+        gap: 30px;
+    }
+    .header-produit .h2{
+        font-size: 0.8rem;
+    }
+    .header-produit .subtitle{
+        font-size: 0.6rem;
+    }
+
+    .article-card .produit-card{
+        zoom: 0.6;
+    }
+    .produit{
+        gap: 20px;
+    }
+    .dropdown-menu{
+        zoom: 0.7;
+    }
+}

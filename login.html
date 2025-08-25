@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Lissa's Shop</title>
+    <link rel="icon" href="/img/logo.png">
+    <link rel="apple-touch-icon" href="/img/logo.png">
+    <link rel="stylesheet" href="./css/style-login.css">
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+</head>
+<body>
+    <div class="container-login">
+
+        <div class="box-logo">
+            <div id="logo"></div>
+        </div>
+
+        <div class="box-inscription">
+            <form action="">
+                <h5>Mon compte</h5>
+
+                <!-- Connexion -->
+                <div class="box-input">
+                    <input type="email" required>
+                    <span>Email</span>
+                </div>
+                <div class="box-input">
+                    <input type="password" required>
+                    <span>Mot de passe</span>
+                    <i class="fa-solid fa-eye-slash"></i>
+                </div>
+
+                <!-- Option -->
+                <div class="checkbox-group">
+                    <div class="check-group-item">
+                        <input type="checkbox" id="newsletter">
+                        <label for="newsletter">Se souvenir de moi</label>
+                    </div>
+                    <a href="#">Mot de passe oublié ?</a>
+                </div>
+
+                <button type="submit">Connexion</button>
+            </form>
+            <div class="create-account">
+                <p>Pas de compte ?</p>
+                <a href="signIn.html">S'inscrire</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./js/script-login.js"></script>
+</body>
+</html>

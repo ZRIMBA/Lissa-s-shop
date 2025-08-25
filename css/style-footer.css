@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+body{
+    width: 100%;
+    height: auto;
+}
+
+footer{
+    grid-area: footer;
+    background-color: #000000;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 60px 0 40px 0;
+    gap: 40px;
+}
+footer .titre1{
+    color: white;
+}
+footer .fast-link{
+    color: white;
+}
+footer .fast-link, footer .social, footer .contact{
+    font-family: "Open Sans", sans-serif;
+    text-transform: uppercase;
+}
+footer .fast-link h4, footer .social h4, footer .contact h4{
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+footer .fast-link nav ul a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+footer .fast-link nav ul a:hover{
+    color: #D3009E;
+}
+
+footer .fast-link nav ul{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 10px;
+    margin-left: 35px;
+}
+footer .contact-info .type-contact{
+    font-size: 0.9rem;
+    color: rgb(228, 228, 228);
+}
+footer .contact .contact-info{
+    margin-top: 10px;
+}
+footer .contact-info p{
+    font-size: 0.8rem;
+    color: #8C8C8C;
+    text-transform: capitalize;
+}
+footer .social .link-social a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+footer .social .link-social{
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    footer{
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 30px 0;
+    }
+    footer .fast-link, .social, .contact{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    footer .contact-info{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    footer .fast-link nav ul{
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    footer .social .link-social{
+        margin-left: 0;
+    }
+    footer .contact-info p{
+        color: #8C8C8C;
+    }
+    footer .contact .contact-info{
+        margin-top: 0;
+    }
+    footer .fast-link h4, footer .social h4, footer .contact h4{
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        color: rgb(228, 228, 228);
+    }
+    footer .fast-link nav ul a li{
+        font-size: 0.7rem;
+        color: #8C8C8C;
+    }
+    footer .fast-link nav ul{
+        margin-top: 7px;
+        gap: 6px;
+    }
+    footer .link-social i{
+        font-size: 1.1rem;
+        color: #8C8C8C;
+    }
+    footer .social .link-social{
+        margin-top: 0px;
+    }
+    footer .contact-info .type-contact{
+        font-size: 0.7rem;
+    }
+}
